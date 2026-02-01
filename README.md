@@ -1,0 +1,2 @@
+# sevidor
+server de mine
